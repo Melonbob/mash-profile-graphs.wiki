@@ -1,5 +1,5 @@
 ## Installation and Setup
 You will need [R](https://www.r-project.org) and [RStudio Desktop (Open Source Edition)](https://posit.co/download/rstudio-desktop).  The latter link will also let you get R but the first one lets you pick through a list of mirror sites to choose one close to you; you will need this later.  Also RStudio will refer to ~ as your Documents folder at least on Windows. You will see this in the Tools --> Global Options... menu in the Default working directory box.
 
-### Prerequisites
-You will need to install packages readxl and tidyverse if you don' t already have them.
+### Prerequisites Packages
+You will need to install packages 'readxl' and 'tidyverse'
